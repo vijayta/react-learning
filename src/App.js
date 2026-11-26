@@ -21,9 +21,11 @@ import Tabs from './components/tabs/tabs.jsx';
 import InlineTabs from './components/tabs/inline-tabs.jsx';
 import Provider from './components/redux/provider.jsx';
 import MyStore from './myStore.jsx';
+import { StateDemo } from './components/state-demo.jsx';
 
 const pages = [
   { path: '/', label: 'Home' },
+  { path: '/stateDemo', label: 'State Demo' },
   { path: '/practice', label: 'Practice' },
   { path: '/myStore', label: 'My Store' },
   { path: '/tabs', label: 'Tabs' },
@@ -56,6 +58,7 @@ function App() {
     </nav>
     <Routes>
         <Route path="/" element={<Home />} /> 
+        <Route path="/stateDemo" element={<StateDemo />} /> 
         <Route path="/practice" element={<Practice />} />
         <Route path="/myStore" element={<MyStore />} />
         <Route path="/tabs" element={<Tabs />} />

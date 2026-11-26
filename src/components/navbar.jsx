@@ -7,10 +7,10 @@ const Navbar = () => {
 
       <div className="nav-buttons">
         <div className="left-buttons">
-          <button type="button">Home</button>
-          <button type="button">About</button>
-          <button type="button">Contact</button>
-          <button type="button">Balance</button>
+          <button type="button" className="nav-button">Home</button>
+          <button type="button" className="nav-button">About</button>
+          <button type="button" className="nav-button">Contact</button>
+          <button type="button" className="nav-button">Balance</button>
         </div>
 
         <div className="right-buttons">
