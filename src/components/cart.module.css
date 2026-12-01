@@ -1,0 +1,53 @@
+.pageContainer {
+  display: flex;
+  gap: 50px;
+  margin-bottom: 50px;
+}
+
+.productContainer {
+  width: 50%;
+}
+
+.quantityContainer {
+  width: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.quantity {
+  width: 200px;
+  padding: 0;
+  text-align: center;
+}
+
+.quantityButton {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  font-size: 16px !important;
+  font-weight: bold;
+  cursor: pointer;
+  padding: 0 !important;
+  line-height: 30px;
+  margin: 0;
+}
+
+.quantityButtonIcon {
+  display: block;
+  transform: rotate(45deg);
+}
+
+.CartSummary {
+  width: 50%;
+  background-color: rgb(237, 237, 237);
+  padding: 30px;
+  gap: 50px;
+}
+
+.CartSummaryTitle {
+  margin: 0;
+  font-size: 24px;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 20px;
+}

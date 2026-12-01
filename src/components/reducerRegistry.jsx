@@ -1,4 +1,3 @@
-import React from 'react';
 import { counterReducer } from './reducers';
 
 const reducerRegistry = {

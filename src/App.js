@@ -1,17 +1,15 @@
 import './App.css';
 // import ReactDOM from 'react-dom';
-import Home from './components/home.jsx';
 import Practice from './components/practice.jsx';
 import Basic from './components/basic.jsx';
 import Welcome from './components/welcome.jsx';
 import Profile from './components/profile.jsx';
-import Product from './components/product.jsx';
 import Hooks from './components/hooks.jsx';
 import ThemeContext from './components/themeContext.jsx';
 import ThemeButton from './components/themedButton.jsx';
 import Api from './components/api.jsx';
 import Handling from './components/handling.jsx';
-import { BrowserRouter, Routes, Route, Link } from 'react-router-dom';
+import { BrowserRouter, Routes, Route, NavLink } from 'react-router-dom';
 import UseRef from './components/useRef.jsx';
 import ContainerComponent from './components/container-component.jsx';
 import LocalState from './components/localState.jsx';
@@ -22,17 +20,29 @@ import InlineTabs from './components/tabs/inline-tabs.jsx';
 import Provider from './components/redux/provider.jsx';
 import MyStore from './myStore.jsx';
 import { StateDemo } from './components/state-demo.jsx';
+import { CountHistory } from './components/count-history.jsx';
+import { ShoppingCart } from './components/state-lifting-in-cart.jsx';
+import { CounterWithReducer } from './components/counterWithReducer.jsx';
+import { CounterWithInit } from './components/counterWithInit.jsx';
+import { CustomCounterWithReducer } from './components/customeCounterWithReducer.jsx';
+import { ShoppingCartWithReducer } from './components/ShoppingCartWithReducer.jsx';
+import Dashboard from './components/context/context-demo.jsx';
 
 const pages = [
-  { path: '/', label: 'Home' },
+  { path: '/', label: 'Dashboard' },
+  { path: '/ShoppingCart', label: 'Product Cart State Lifting' },
   { path: '/stateDemo', label: 'State Demo' },
+  { path: '/CountHistory', label: 'Count History' },
+  { path: '/CounterWithReducer', label: 'Counter With Reducer' },
+  { path: '/CustomCounterWithReducer', label: 'Custom Counter With Reducer' },
+  { path: '/CounterWithInit', label: 'Counter With Init' },
+  { path: '/ShoppingCartWithReducer', label: 'Shopping Cart With Reducer' },
   { path: '/practice', label: 'Practice' },
   { path: '/myStore', label: 'My Store' },
   { path: '/tabs', label: 'Tabs' },
   { path: '/basic', label: 'Basic' },
   { path: '/welcome', label: 'Welcome' },
   { path: '/profile', label: 'Profile' },
-  { path: '/product', label: 'Product' },
   { path: '/hooks', label: 'Hooks' },
   { path: '/useRef', label: 'UseRef' },
   { path: '/containerComponent', label: 'Container Component' },
@@ -51,21 +61,26 @@ function App() {
   <BrowserRouter>
     <nav className="page-nav">
       {pages.map((page) => (
-        <Link key={page.path} to={page.path}>
+        <NavLink key={page.path} to={page.path} end>
           {page.label}
-        </Link>
+        </NavLink>
       ))}
     </nav>
     <Routes>
-        <Route path="/" element={<Home />} /> 
+        <Route path="/" element={<Dashboard />} />
+        <Route path="/ShoppingCart" element={<ShoppingCart />} />
         <Route path="/stateDemo" element={<StateDemo />} /> 
+        <Route path="/CountHistory" element={<CountHistory />} />
+        <Route path="/CounterWithReducer" element={<CounterWithReducer />} />
+        <Route path="/CustomCounterWithReducer" element={<CustomCounterWithReducer />} />
+        <Route path="/CounterWithInit" element={<CounterWithInit />} />
+        <Route path="/ShoppingCartWithReducer" element={<ShoppingCartWithReducer />} />
         <Route path="/practice" element={<Practice />} />
         <Route path="/myStore" element={<MyStore />} />
         <Route path="/tabs" element={<Tabs />} />
         <Route path="/basic" element={<Basic />} />
         <Route path="/welcome" element={<Welcome name="vijaytaaa" />} />
         <Route path="/profile" element={<Profile />} />
-        <Route path="/product" element={<Product />} />
         <Route path="/hooks" element={<Hooks />} />
         <Route path="/useRef" element={<UseRef />} />
         <Route path="/containerComponent" element={<ContainerComponent />} />

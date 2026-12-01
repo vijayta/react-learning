@@ -13,4 +13,20 @@ body {
 
 .page-nav a {
   color: #1a56db;
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  font-size: 12px;
+  letter-spacing: 1px;
+  font-weight: 600;
+  text-transform: uppercase;
+  transition: all 0.3s ease;
+}
+
+.page-nav a.active {
+  background-color: #eeedfa;
+}
+
+.page-nav a:hover {
+  background-color: #dddaff;
 }

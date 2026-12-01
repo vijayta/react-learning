@@ -190,3 +190,18 @@ button:not(.nav-button) {
   font-weight: bold;
   margin-bottom: 10px;
 }
+
+.green {
+  font-weight: bold;
+  color: green;
+}
+
+.pink {
+  font-weight: bold;
+  color: pink;
+}
+
+.red {
+  font-weight: bold;
+  color: red;
+}
