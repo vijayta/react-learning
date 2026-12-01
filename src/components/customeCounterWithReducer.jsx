@@ -28,7 +28,7 @@ const useStateCustom = (initialValue) => {
 export const CustomCounterWithReducer = () => {
   const [count, setCount] = useStateCustom(0);
 
-  const [data, setData] = useStateCustom(() => {
+  const [data] = useStateCustom(() => {
     console.log("Expensive data initialization");
     return Array(100).fill(0);
   });
