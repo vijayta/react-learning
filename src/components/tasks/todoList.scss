@@ -1,0 +1,76 @@
+.todo-page {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 24px 16px;
+  color: #1a1a1a;
+}
+
+.todo-heading {
+  margin: 0 0 20px;
+  font-size: 1.75rem;
+  font-weight: 600;
+}
+
+.todo-input-row {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.todo-input {
+  flex: 1;
+  width: 100%;
+  padding: 10px 24px !important;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 1rem;
+  box-sizing: border-box;
+
+  &:focus {
+    outline: none;
+    border-color: #555;
+  }
+}
+
+.todo-edit-input {
+  flex: 1;
+  padding: 6px 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+.todo-btn {
+  padding: 10px 24px !important;
+}
+
+.todo-actions {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.todo-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.todo-item {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 0;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.todo-text {
+  flex: 1;
+  font-size: 1rem;
+
+  &.checked {
+    text-decoration: line-through;
+    color: #888;
+  }
+}

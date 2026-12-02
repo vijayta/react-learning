@@ -28,6 +28,7 @@ import { CustomCounterWithReducer } from './components/customeCounterWithReducer
 import { ShoppingCartWithReducer } from './components/ShoppingCartWithReducer.jsx';
 import Dashboard from './components/context/context-demo.jsx';
 import { UseRefDemo } from './components/stopWatch.jsx';
+import TodoList from './components/tasks/todoList.jsx';
 
 const pages = [
   { path: '/', label: 'Dashboard' },
@@ -56,6 +57,7 @@ const pages = [
   { path: '/theme', label: 'Theme' },
   { path: '/handling', label: 'Handling' },
   { path: '/api', label: 'API' },
+  { path: '/todoList', label: 'Todo List' },
 ];
 
 function App() {
@@ -100,6 +102,7 @@ function App() {
         </ThemeContext.Provider>} />
         <Route path="/handling" element={<Handling />} />
         <Route path="/api" element={<Api />} />
+        <Route path="/todoList" element={<TodoList />} />
     </Routes>
   </BrowserRouter>
   );
