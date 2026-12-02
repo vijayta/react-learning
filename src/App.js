@@ -27,11 +27,13 @@ import { CounterWithInit } from './components/counterWithInit.jsx';
 import { CustomCounterWithReducer } from './components/customeCounterWithReducer.jsx';
 import { ShoppingCartWithReducer } from './components/ShoppingCartWithReducer.jsx';
 import Dashboard from './components/context/context-demo.jsx';
+import { UseRefDemo } from './components/stopWatch.jsx';
 
 const pages = [
   { path: '/', label: 'Dashboard' },
   { path: '/ShoppingCart', label: 'Product Cart State Lifting' },
   { path: '/stateDemo', label: 'State Demo' },
+  { path: '/useRefDemo', label: 'Stop Watch/focus useRef' },
   { path: '/CountHistory', label: 'Count History' },
   { path: '/CounterWithReducer', label: 'Counter With Reducer' },
   { path: '/CustomCounterWithReducer', label: 'Custom Counter With Reducer' },
@@ -70,6 +72,7 @@ function App() {
         <Route path="/" element={<Dashboard />} />
         <Route path="/ShoppingCart" element={<ShoppingCart />} />
         <Route path="/stateDemo" element={<StateDemo />} /> 
+        <Route path="/useRefDemo" element={<UseRefDemo />} />
         <Route path="/CountHistory" element={<CountHistory />} />
         <Route path="/CounterWithReducer" element={<CounterWithReducer />} />
         <Route path="/CustomCounterWithReducer" element={<CustomCounterWithReducer />} />

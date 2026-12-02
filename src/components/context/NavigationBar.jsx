@@ -1,19 +1,35 @@
-import { use } from 'react';
+import { use, useEffect, useState } from 'react';
 import styles from './dashboard.module.css';
 import { UserContext } from './UserContext';
 
-export const NavigationBar = ({ isLoading = true}) => {
+export const NavigationBar = ({ isLoading = true }) => {
+  const [showLoading, setShowLoading] = useState(isLoading);
+  const { user, setUser } = use(UserContext);
 
-  if (isLoading) {
+  useEffect(() => {
+    if (!isLoading) {
+      setShowLoading(false);
+      return;
+    }
+
+    setShowLoading(true);
+    const timer = setTimeout(() => {
+      setShowLoading(false);
+    }, 4000);
+
+    return () => clearTimeout(timer);
+  }, [isLoading]);
+
+  if (showLoading) {
     return <div>Loading...</div>;
   }
 
-  const {user, setUser} = use(UserContext);
   const toggleTheme = () => {
     setUser({
-      ...user, 
-      theme: user.theme === 'light' ? 'dark' : 'light'});
-  }
+      ...user,
+      theme: user.theme === 'light' ? 'dark' : 'light',
+    });
+  };
 
   return (
     <div className={styles.navigationBar}>
@@ -22,10 +38,8 @@ export const NavigationBar = ({ isLoading = true}) => {
       <p>Email: {user.email}</p>
       <p>Role: {user.role}</p>
       <p>Theme: {user.theme}</p>
-    
-      <button onClick={toggleTheme}>
-        Toggle Theme
-      </button>
+
+      <button onClick={toggleTheme} className={`${user.theme === 'light' ? styles.lightTheme : styles.darkTheme}`}>Toggle Theme</button>
     </div>
   );
 };

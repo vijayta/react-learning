@@ -3,3 +3,23 @@
   background-color: rgb(245, 245, 245);
   color: #333;
 }
+
+body:has(.darkTheme) {
+  background-color: #333;
+  color: #fff;
+
+  .dashboard {
+    background-color: #333;
+    color: #fff;
+  }
+}
+
+body:has(.lightTheme) {
+  background-color: #fff;
+  color: #333;
+
+  .dashboard {
+    background-color: #fff;
+    color: #333;
+  }
+}
