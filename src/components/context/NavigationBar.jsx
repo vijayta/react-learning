@@ -21,7 +21,7 @@ export const NavigationBar = ({ isLoading = true }) => {
   }, [isLoading]);
 
   if (showLoading) {
-    return <div>Loading...</div>;
+    return <div>Loading... <br /><small>(this loading..  will show for 4 seconds added it static with timer)</small></div>;
   }
 
   const toggleTheme = () => {
