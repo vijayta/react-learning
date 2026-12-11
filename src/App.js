@@ -18,6 +18,7 @@ import ReducerRegistry from './components/reducerRegistry.jsx';
 import Tabs from './components/tabs/tabs.jsx';
 import InlineTabs from './components/tabs/inline-tabs.jsx';
 import Provider from './components/redux/provider.jsx';
+import Counter from './components/redux-more/conter.jsx';
 import MyStore from './myStore.jsx';
 import { StateDemo } from './components/state-demo.jsx';
 import { CountHistory } from './components/count-history.jsx';
@@ -40,6 +41,7 @@ const pages = [
   { path: '/CustomCounterWithReducer', label: 'Custom Counter With Reducer' },
   { path: '/CounterWithInit', label: 'Counter With Init' },
   { path: '/ShoppingCartWithReducer', label: 'Shopping Cart With Reducer' },
+  { path: '/counter', label: 'Redux More Counter' },
   { path: '/practice', label: 'Practice' },
   { path: '/myStore', label: 'My Store' },
   { path: '/tabs', label: 'Tabs' },
@@ -84,7 +86,7 @@ function App() {
         <Route path="/myStore" element={<MyStore />} />
         <Route path="/tabs" element={<Tabs />} />
         <Route path="/basic" element={<Basic />} />
-        <Route path="/welcome" element={<Welcome name="vijaytaaa" />} />
+        <Route path="/welcome" element={<Welcome name="vijayta" />} />
         <Route path="/profile" element={<Profile />} />
         <Route path="/hooks" element={<Hooks />} />
         <Route path="/useRef" element={<UseRef />} />
@@ -94,6 +96,7 @@ function App() {
         <Route path="/reducerRegistry" element={<ReducerRegistry />} />
         <Route path="/inlineTabs" element={<InlineTabs />} />
         <Route path="/redux/provider" element={<Provider />} />
+        <Route path="/counter" element={<Counter />} />
         <Route path="/theme" element={<ThemeContext.Provider value="light">
           <div>
             <h1>Theme Button</h1>
