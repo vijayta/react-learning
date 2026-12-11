@@ -5,8 +5,7 @@ import Basic from './components/basic.jsx';
 import Welcome from './components/welcome.jsx';
 import Profile from './components/profile.jsx';
 import Hooks from './components/hooks.jsx';
-import ThemeContext from './components/themeContext.jsx';
-import ThemeButton from './components/themedButton.jsx';
+import { ThemePage } from './components/themedButton.jsx';
 import Api from './components/api.jsx';
 import Handling from './components/handling.jsx';
 import { BrowserRouter, Routes, Route, NavLink } from 'react-router-dom';
@@ -97,12 +96,7 @@ function App() {
         <Route path="/inlineTabs" element={<InlineTabs />} />
         <Route path="/redux/provider" element={<Provider />} />
         <Route path="/counter" element={<Counter />} />
-        <Route path="/theme" element={<ThemeContext.Provider value="light">
-          <div>
-            <h1>Theme Button</h1>
-            <ThemeButton />
-          </div>
-        </ThemeContext.Provider>} />
+        <Route path="/theme" element={<ThemePage />} />
         <Route path="/handling" element={<Handling />} />
         <Route path="/api" element={<Api />} />
         <Route path="/todoList" element={<TodoList />} />

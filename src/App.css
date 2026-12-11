@@ -30,3 +30,19 @@ body {
 .page-nav a:hover {
   background-color: #dddaff;
 }
+
+
+.themeContainer {
+  background: #ffffff;
+  padding: 24px;
+  min-height: 160px;
+  border-radius: 8px;
+
+  .themeButton {
+    background: #ffffff;
+    border: 1px solid #111;
+    padding: 8px 16px;
+    margin-right: 8px;
+    cursor: pointer;
+  }
+}
