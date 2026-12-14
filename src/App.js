@@ -32,6 +32,7 @@ import { UseRefDemo } from './components/stopWatch.jsx';
 import TodoList from './components/tasks/todoList.jsx';
 import FormValidation from './components/formValidation.jsx';
 import Products from './components/products.jsx';
+import Email from './components/email.jsx';
 
 const pages = [
   { path: '/', label: 'Dashboard' },
@@ -64,6 +65,7 @@ const pages = [
   { path: '/todoList', label: 'Todo List' },
   { path: '/formValidation', label: 'Form Validation' },
   { path: '/products', label: 'Products' },
+  { path: '/email', label: 'Email' },
 ];
 
 function App() {
@@ -107,6 +109,7 @@ function App() {
         <Route path="/todoList" element={<TodoList />} />
         <Route path="/formValidation" element={<FormValidation />} />
         <Route path="/products" element={<Products />} />
+        <Route path="/email" element={<Email />} />
     </Routes>
   </BrowserRouter>
   );

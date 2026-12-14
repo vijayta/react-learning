@@ -201,6 +201,7 @@ button:not(.nav-button) {
   display: flex;
   flex-direction: row;
   flex-wrap: wrap;
+  align-items: flex-start;
   gap: 20px;
 }
 
@@ -246,7 +247,7 @@ button:not(.nav-button) {
     flex-direction: column;
     flex-wrap: wrap;
     gap: 10px;
-    
+
   }
 }
 
@@ -263,4 +264,19 @@ button:not(.nav-button) {
 .red {
   font-weight: bold;
   color: red;
+}
+
+
+.email-fields {
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 20px;
+  label {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
 }
