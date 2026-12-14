@@ -106,9 +106,10 @@
   flex-direction: row;
   flex-wrap: wrap;
   gap: 20px;
+  width: 60%;
 
   li {
-    width: calc(25% - 40px);
+    width: calc(50% - 40px);
     list-style: none;
     padding: 10px;
     border: 1px solid #ccc;
@@ -185,10 +186,68 @@ button:not(.nav-button) {
   }
 }
 
-.total-cart-items {
+.cart-summary {
   font-size: 20px;
   font-weight: bold;
   margin-bottom: 10px;
+  width: 35%;
+  border: 1px solid #ccc;
+  padding: 20px;
+  border-radius: 5px;
+  box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.1);
+}
+
+.product-list-container {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.added-item-block {
+  width: 100%;
+}
+
+.added-item-block-content {
+  margin-bottom: 10px;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  width: calc(100% - 40px);
+  gap: 20px;
+  border: 1px solid #ccc;
+  padding: 16px;
+  border-radius: 5px;
+  box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.1);
+
+  .added-item-image {
+    width: 100px;
+    height: 100px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.1);
+  }
+  .added-item-title {
+    font-size: 16px;
+    font-weight: bold;
+    color: #000;
+  }
+  .added-item-quantity {
+    font-size: 14px;
+    font-weight: bold;
+    color: #000;
+  }
+  .added-item-price {
+    font-size: 14px;
+    font-weight: bold;
+    color: #000;
+  }
+  .added-item-block-content-details {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 10px;
+    
+  }
 }
 
 .green {

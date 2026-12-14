@@ -31,6 +31,7 @@ import Dashboard from './components/context/context-demo.jsx';
 import { UseRefDemo } from './components/stopWatch.jsx';
 import TodoList from './components/tasks/todoList.jsx';
 import FormValidation from './components/formValidation.jsx';
+import Products from './components/products.jsx';
 
 const pages = [
   { path: '/', label: 'Dashboard' },
@@ -62,6 +63,7 @@ const pages = [
   { path: '/api', label: 'API' },
   { path: '/todoList', label: 'Todo List' },
   { path: '/formValidation', label: 'Form Validation' },
+  { path: '/products', label: 'Products' },
 ];
 
 function App() {
@@ -104,6 +106,7 @@ function App() {
         <Route path="/api" element={<Api />} />
         <Route path="/todoList" element={<TodoList />} />
         <Route path="/formValidation" element={<FormValidation />} />
+        <Route path="/products" element={<Products />} />
     </Routes>
   </BrowserRouter>
   );
