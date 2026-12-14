@@ -33,6 +33,7 @@ import TodoList from './components/tasks/todoList.jsx';
 import FormValidation from './components/formValidation.jsx';
 import Products from './components/products.jsx';
 import Email from './components/email.jsx';
+import MonsterGame from './components/monsterGame.jsx';
 
 const pages = [
   { path: '/', label: 'Dashboard' },
@@ -66,6 +67,7 @@ const pages = [
   { path: '/formValidation', label: 'Form Validation' },
   { path: '/products', label: 'Products' },
   { path: '/email', label: 'Email' },
+  { path: '/monsterGame', label: 'Monster Game' },
 ];
 
 function App() {
@@ -110,6 +112,7 @@ function App() {
         <Route path="/formValidation" element={<FormValidation />} />
         <Route path="/products" element={<Products />} />
         <Route path="/email" element={<Email />} />
+        <Route path="/monsterGame" element={<MonsterGame />} />
     </Routes>
   </BrowserRouter>
   );
