@@ -1,3 +1,4 @@
+import { BrowserRouter, Routes, Route, NavLink } from 'react-router-dom';
 import './App.css';
 // import ReactDOM from 'react-dom';
 import Practice from './components/practice.jsx';
@@ -8,7 +9,7 @@ import Hooks from './components/hooks.jsx';
 import { ThemePage } from './components/themedButton.jsx';
 import Api from './components/api.jsx';
 import Handling from './components/handling.jsx';
-import { BrowserRouter, Routes, Route, NavLink } from 'react-router-dom';
+
 import UseRef from './components/useRef.jsx';
 import ContainerComponent from './components/container-component.jsx';
 import LocalState from './components/localState.jsx';
@@ -29,6 +30,7 @@ import { ShoppingCartWithReducer } from './components/ShoppingCartWithReducer.js
 import Dashboard from './components/context/context-demo.jsx';
 import { UseRefDemo } from './components/stopWatch.jsx';
 import TodoList from './components/tasks/todoList.jsx';
+import FormValidation from './components/formValidation.jsx';
 
 const pages = [
   { path: '/', label: 'Dashboard' },
@@ -59,6 +61,7 @@ const pages = [
   { path: '/handling', label: 'Handling' },
   { path: '/api', label: 'API' },
   { path: '/todoList', label: 'Todo List' },
+  { path: '/formValidation', label: 'Form Validation' },
 ];
 
 function App() {
@@ -100,6 +103,7 @@ function App() {
         <Route path="/handling" element={<Handling />} />
         <Route path="/api" element={<Api />} />
         <Route path="/todoList" element={<TodoList />} />
+        <Route path="/formValidation" element={<FormValidation />} />
     </Routes>
   </BrowserRouter>
   );
