@@ -1,10 +1,10 @@
-import { use, useEffect, useState } from 'react';
+import { useContext, useEffect, useState } from 'react';
 import styles from './dashboard.module.css';
 import { UserContext } from './UserContext';
 
 export const NavigationBar = ({ isLoading = true }) => {
   const [showLoading, setShowLoading] = useState(isLoading);
-  const { user, setUser } = use(UserContext);
+  const { user, setUser } = useContext(UserContext);
 
   useEffect(() => {
     if (!isLoading) {
