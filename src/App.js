@@ -35,6 +35,7 @@ import Products from './components/products.jsx';
 import Email from './components/email.jsx';
 import MonsterGame from './components/monsterGame.jsx';
 import ContactForm from './components/contactForm.jsx';
+import MathQuiz from './components/mathQuiz.jsx';
 
 const pages = [
   { path: '/', label: 'Dashboard' },
@@ -70,6 +71,7 @@ const pages = [
   { path: '/email', label: 'Email' },
   { path: '/monsterGame', label: 'Monster Game' },
   { path: '/contactForm', label: 'Contact Form' },
+  { path: '/mathQuiz', label: 'Math Quiz' },
 ];
 
 function App() {
@@ -116,6 +118,7 @@ function App() {
         <Route path="/email" element={<Email />} />
         <Route path="/monsterGame" element={<MonsterGame />} />
         <Route path="/contactForm" element={<ContactForm />} />
+        <Route path="/mathQuiz" element={<MathQuiz />} />
     </Routes>
   </BrowserRouter>
   );
