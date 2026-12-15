@@ -34,6 +34,7 @@ import FormValidation from './components/formValidation.jsx';
 import Products from './components/products.jsx';
 import Email from './components/email.jsx';
 import MonsterGame from './components/monsterGame.jsx';
+import ContactForm from './components/contactForm.jsx';
 
 const pages = [
   { path: '/', label: 'Dashboard' },
@@ -68,6 +69,7 @@ const pages = [
   { path: '/products', label: 'Products' },
   { path: '/email', label: 'Email' },
   { path: '/monsterGame', label: 'Monster Game' },
+  { path: '/contactForm', label: 'Contact Form' },
 ];
 
 function App() {
@@ -113,6 +115,7 @@ function App() {
         <Route path="/products" element={<Products />} />
         <Route path="/email" element={<Email />} />
         <Route path="/monsterGame" element={<MonsterGame />} />
+        <Route path="/contactForm" element={<ContactForm />} />
     </Routes>
   </BrowserRouter>
   );

@@ -166,7 +166,7 @@ button:not(.nav-button) {
   color: #fff;
   border: 0;
   border-radius: 24px;
-  padding: 10px;
+  padding: 10px 24px;
   font-size: 12px;
   font-weight: bold;
   align-items: center;
