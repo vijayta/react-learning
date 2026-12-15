@@ -34,13 +34,10 @@ function createQuestion() {
     answer = num1 * num2;
     symbol = '×';
   } else {
-    // division: pick small numbers so the answer is a whole number
-    // example: 12 ÷ 3 = 4  →  num1 = 12, num2 = 3, answer = 4
     answer = getRandomNumber(1, 9);
     num2 = getRandomNumber(1, 9);
     num1 = answer * num2;
 
-    // if num1 is 20 or more, try again with smaller values
     if (num1 >= 20) {
       answer = getRandomNumber(1, 4);
       num2 = getRandomNumber(1, 4);
@@ -91,14 +88,11 @@ function MathQuiz() {
   const [score, setScore] = useState(0);
   const [results, setResults] = useState([]);
 
-  // timer: every 1 second, subtract 1 from timeLeft
   useEffect(function () {
-    // do not run the timer on start/finish screens, or after timeout
     if (!started || finished || timedOut) {
       return;
     }
 
-    // when time hits 0, lock the input
     if (timeLeft <= 0) {
       setTimedOut(true);
       return;
@@ -108,7 +102,6 @@ function MathQuiz() {
       setTimeLeft(timeLeft - 1);
     }, 1000);
 
-    // cleanup: clear the timeout if the component updates again
     return function () {
       clearTimeout(timerId);
     };
